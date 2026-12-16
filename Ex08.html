@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My page</title>
+</head>
+
+<body>
+    <form action="test.py" method="post">
+        <input type="hidden" name="nb" value="6647738">
+
+        <label for="username">Username:</label>
+        <br>
+        <input type="text" id="username" name="username" placeholder="Choose a unique username" required>
+        <hr>
+
+        <label for="password">Password:</label>
+        <br>
+        <input type="password" id="password" name="password" placeholder="Use at least 8 characters">
+        <hr>
+
+        <label for="mobile">Mobile:</label>
+        <br>
+        <input type="tel" id="mobile" name="mobile" placeholder="Example: +20100 (234) 123">
+        <hr>
+
+        <label for="email">Email:</label>
+        <br>
+        <input type="email" id="email" name="email" placeholder="Example: name@example.com" required>
+        <hr>
+
+        <label for="subject">Subject:</label>
+        <br>
+        <input type="text" id="subject" name="subject" placeholder="Briefly describe your message">
+        <hr>
+
+        <input type="reset" value="Empty Form">
+        <input type="submit" value="Send Data">
+    </form>
+</body>
+
+</html>
